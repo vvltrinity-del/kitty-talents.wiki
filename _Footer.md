@@ -5,7 +5,6 @@
   <div class="search"><label for="q" class="eyebrow">Search the tables</label><input id="q" type="search" placeholder="Try “pounce”, “frost” or “collar”" autocomplete="off"><output id="q-count" for="q"></output></div>
 </div></header>
 
-<section id="start"><h2>Getting started</h2>
 <ol class="steps">
 <li><div><b>Find a Talented Cat.</b> They spawn in jungles and villages. Break grass, tall grass or ferns for <b>Catnip Leaves</b> (15% per block).</div></li>
 <li><div><b>Tame it.</b> A <b>Catnip Treat</b> always works. Catnip Leaf works half the time, raw fish one time in three.
