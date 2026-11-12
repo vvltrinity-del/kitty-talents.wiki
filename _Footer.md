@@ -5,11 +5,6 @@
   <div class="search"><label for="q" class="eyebrow">Search the tables</label><input id="q" type="search" placeholder="Try “pounce”, “frost” or “collar”" autocomplete="off"><output id="q-count" for="q"></output></div>
 </div></header>
 
-<div class="wrap">
-<nav class="toc" aria-label="Contents"><a href="#start">Getting started</a><a href="#screen">The cat screen</a><a href="#care">Care</a><a href="#living">Living cats</a><a href="#progress">Levels and talents</a><a href="#talents">Talent list</a><a href="#modes">Behaviour modes</a><a href="#combat">Combat</a><a href="#abilities">Abilities</a><a href="#twine">Twine</a><a href="#whistle">Whistle and tools</a><a href="#jobs">Jobs and production</a><a href="#breeding">Breeding</a><a href="#gear">Gear and style</a><a href="#together">Playing together</a><a href="#items">Items and blocks</a><a href="#servers">Servers and modpacks</a><a href="#faq">Questions</a></nav>
-<main>
-<details class="toc-m"><summary>Contents</summary><div><a href="#start">Getting started</a><a href="#screen">The cat screen</a><a href="#care">Care</a><a href="#living">Living cats</a><a href="#progress">Levels and talents</a><a href="#talents">Talent list</a><a href="#modes">Behaviour modes</a><a href="#combat">Combat</a><a href="#abilities">Abilities</a><a href="#twine">Twine</a><a href="#whistle">Whistle and tools</a><a href="#jobs">Jobs and production</a><a href="#breeding">Breeding</a><a href="#gear">Gear and style</a><a href="#together">Playing together</a><a href="#items">Items and blocks</a><a href="#servers">Servers and modpacks</a><a href="#faq">Questions</a></div></details>
-
 <section id="start"><h2>Getting started</h2>
 <ol class="steps">
 <li><div><b>Find a Talented Cat.</b> They spawn in jungles and villages. Break grass, tall grass or ferns for <b>Catnip Leaves</b> (15% per block).</div></li>
